@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "version": "2026.11.22.1",
+  "version": "2026.12.07.1",
   "entries": [
     {
       "brand": "Bambu Lab",
@@ -1068,6 +1068,46 @@
     },
     {
       "brand": "Bambu Lab",
+      "material_id": "GFA20",
+      "variant_id": "A20-B00",
+      "color_name": "Cyan",
+      "filament_code": "18600",
+      "source": "https://github.com/queengooborg/Bambu-Lab-RFID-Library/blob/d27781108dc077a0a47cf633babe89f0593a027c/PLA/PLA%20Palette/Cyan/2ED31CBD/hf-mf-2ED31CBD.nfc"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA20",
+      "variant_id": "A20-K00",
+      "color_name": "Key",
+      "filament_code": "18101",
+      "source": "https://github.com/queengooborg/Bambu-Lab-RFID-Library/blob/d27781108dc077a0a47cf633babe89f0593a027c/PLA/PLA%20Palette/Magenta/7A8833BD/hf-mf-7A8833BD.nfc"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA20",
+      "variant_id": "A20-R00",
+      "color_name": "Magenta",
+      "filament_code": "18200",
+      "source": "https://github.com/queengooborg/Bambu-Lab-RFID-Library/blob/d27781108dc077a0a47cf633babe89f0593a027c/PLA/PLA%20Palette/Magenta/8A5FCCC2/hf-mf-8A5FCCC2.nfc"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA20",
+      "variant_id": "A20-W00",
+      "color_name": "White",
+      "filament_code": "18100",
+      "source": "https://github.com/queengooborg/Bambu-Lab-RFID-Library/blob/d27781108dc077a0a47cf633babe89f0593a027c/PLA/PLA%20Palette/White/1413BA10/hf-mf-1413BA10.nfc"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA20",
+      "variant_id": "A20-Y00",
+      "color_name": "Yellow",
+      "filament_code": "18400",
+      "source": "https://github.com/queengooborg/Bambu-Lab-RFID-Library/blob/d27781108dc077a0a47cf633babe89f0593a027c/PLA/PLA%20Palette/Yellow/D499F90F/hf-mf-D499F90F.nfc"
+    },
+    {
+      "brand": "Bambu Lab",
       "material_id": "GFA50",
       "variant_id": "A50-D6",
       "color_name": "Lava Gray",
@@ -1549,10 +1589,50 @@
     {
       "brand": "Bambu Lab",
       "material_id": "GFU02",
+      "variant_id": "U02-G0",
+      "color_name": "Neon Green",
+      "filament_code": "53500",
+      "source": "https://github.com/queengooborg/Bambu-Lab-RFID-Library/blob/d27781108dc077a0a47cf633babe89f0593a027c/TPU/TPU%20for%20AMS/Neon%20Green/3AAA40FE/hf-mf-3AAA40FE.nfc"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFU02",
       "variant_id": "U02-K0",
       "color_name": "Black",
       "filament_code": "53101",
       "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFU02",
+      "variant_id": "U02-R0",
+      "color_name": "Red",
+      "filament_code": "53200",
+      "source": "https://github.com/queengooborg/Bambu-Lab-RFID-Library/blob/d27781108dc077a0a47cf633babe89f0593a027c/TPU/TPU%20for%20AMS/Red/27BE7B2D/hf-mf-27BE7B2D.nfc"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFU02",
+      "variant_id": "U02-W0",
+      "color_name": "White",
+      "filament_code": "53100",
+      "source": "https://github.com/queengooborg/Bambu-Lab-RFID-Library/blob/d27781108dc077a0a47cf633babe89f0593a027c/TPU/TPU%20for%20AMS/White/768EEACA/hf-mf-768EEACA.nfc"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFU02",
+      "variant_id": "U02-Y0",
+      "color_name": "Yellow",
+      "filament_code": "53400",
+      "source": "https://github.com/queengooborg/Bambu-Lab-RFID-Library/blob/d27781108dc077a0a47cf633babe89f0593a027c/TPU/TPU%20for%20AMS/Yellow/2AD179E9/hf-mf-2AD179E9.nfc"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFU06",
+      "variant_id": "U06-K00",
+      "color_name": "Black",
+      "filament_code": "56100",
+      "source": "https://github.com/queengooborg/Bambu-Lab-RFID-Library/blob/d27781108dc077a0a47cf633babe89f0593a027c/TPU/TPU%2075A%20%282.85mm%29/Black/0AEDADBC/hf-mf-0AEDADBC.nfc"
     },
     {
       "brand": "ELEGOO",

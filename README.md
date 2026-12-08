@@ -10,7 +10,7 @@ The Bambu decoder originates from [amilham/flipper-bambu](https://github.com/ami
 
 ## Downloads
 
-The publication destination is [GitHub Releases](https://github.com/amilham/core2-spool-scanner/releases). Repository and release publication are being completed; asset availability will be confirmed after that step.
+Firmware, the Mac installer, and independent catalog updates are available from [GitHub Releases](https://github.com/amilham/core2-spool-scanner/releases).
 
 For [release v0.2.1](https://github.com/amilham/core2-spool-scanner/releases/tag/v0.2.1), choose:
 
@@ -56,7 +56,7 @@ wake behavior, and the physical checks still required for this release.
 
 ## Remote updates
 
-The catalog is a versioned JSON snapshot maintained independently of firmware. The embedded fallback has 199 exact definitions: 194 Bambu entries including Cyan `A00-B08`, plus five color-qualified native Type 2 fixture matches. `data/catalog.json` contains the initial maintained snapshot. Entries use exact brand/material/variant IDs with an optional exact RGBA qualifier; generic color guesses stay outside the catalog.
+The catalog is a versioned JSON snapshot maintained independently of firmware. The embedded fallback has 199 exact definitions: 194 Bambu entries including Cyan `A00-B08`, plus five color-qualified native Type 2 fixture matches. The maintained snapshot in `data/catalog.json` adds five PLA Palette colors, TPU 75A Black (2.85 mm), and four TPU for AMS colors. See the [capture evidence and remaining gaps](docs/CATALOG-2026.12.07.1.md). Entries use exact brand/material/variant IDs with an optional exact RGBA qualifier; generic color guesses stay outside the catalog.
 
 The Mac companion defaults to the project's [public update feed](https://github.com/amilham/core2-spool-scanner/releases/latest/download/feed.json), validates file size and SHA-256, and signs the exact update manifest with this Mac's locally generated P-256 owner key. The scanner accepts changes while its physical UPDATE window is open and verifies the signature, fresh session nonce, target hardware, size, and payload hash. Owner-key enrollment requires local fingerprint confirmation. The private key stays on the owner's computer.
 
@@ -64,7 +64,7 @@ Catalog activation keeps two committed copies with hashes and generations. A dam
 
 Firmware arrives in the inactive 3 MiB application slot. The application delays Arduino's automatic OTA confirmation, supervises trial startup, and accepts a trial after healthy display/storage/catalog/BLE initialization and ten seconds of main-loop operation. An unhealthy trial triggers the rollback path. Physical power-loss/rollback tests are part of the commissioning checklist.
 
-Choose **Check for updates**, then **Install catalog updates** or **Install firmware updates** in the companion menu to use the project feed after publication. **Set the update-feed URL** selects an optional alternative HTTPS feed. Local catalog files work through **Install a local catalog file**. The source includes release generation and GitHub publishing tools; see [companion and publishing documentation](docs/companion.md).
+Choose **Check for updates**, then **Install catalog updates** or **Install firmware updates** in the companion menu to use the project feed. **Set the update-feed URL** selects an optional alternative HTTPS feed. Local catalog files work through **Install a local catalog file**. The source includes release generation and GitHub publishing tools; see [companion and publishing documentation](docs/companion.md).
 
 ## Filament support
 

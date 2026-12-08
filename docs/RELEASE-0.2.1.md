@@ -1,9 +1,7 @@
 # Release 0.2.1 — display dimming and battery sleep
 
 Repository: [amilham/core2-spool-scanner](https://github.com/amilham/core2-spool-scanner).
-The release is being prepared for
-[v0.2.1](https://github.com/amilham/core2-spool-scanner/releases/tag/v0.2.1).
-Public availability remains pending publication of the release and its assets.
+The installer, original source ZIP, application, catalog, and update feed are available in [release v0.2.1](https://github.com/amilham/core2-spool-scanner/releases/tag/v0.2.1).
 
 ## Included changes
 
