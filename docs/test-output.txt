@@ -1,0 +1,72 @@
+Decoder / keys
+
+test_api_invalid_arguments_and_stale_output (__main__.BambuCoreTests.test_api_invalid_arguments_and_stale_output) ... ok
+test_binary_optional_text_preserves_raw_block (__main__.BambuCoreTests.test_binary_optional_text_preserves_raw_block) ... ok
+test_blank_tray_ids_use_uid_identity (__main__.BambuCoreTests.test_blank_tray_ids_use_uid_identity) ... ok
+test_hkdf_known_answer_all_sixteen_sectors (__main__.BambuCoreTests.test_hkdf_known_answer_all_sixteen_sectors) ... ok
+test_hkdf_matches_independent_python_reference (__main__.BambuCoreTests.test_hkdf_matches_independent_python_reference) ... ok
+test_hkdf_uid_order_and_info_terminator (__main__.BambuCoreTests.test_hkdf_uid_order_and_info_terminator) ... ok
+test_invalid_dates_keep_raw_text (__main__.BambuCoreTests.test_invalid_dates_keep_raw_text) ... ok
+test_invalid_uid_lengths_rejected (__main__.BambuCoreTests.test_invalid_uid_lengths_rejected) ... ok
+test_json_quotes_and_backslashes_round_trip (__main__.BambuCoreTests.test_json_quotes_and_backslashes_round_trip) ... ok
+test_leap_day_formats_without_inventing_timezone (__main__.BambuCoreTests.test_leap_day_formats_without_inventing_timezone) ... ok
+test_long_uid_fallback_preserves_all_bytes (__main__.BambuCoreTests.test_long_uid_fallback_preserves_all_bytes) ... ok
+test_mask_highest_bit_formats_without_truncation (__main__.BambuCoreTests.test_mask_highest_bit_formats_without_truncation) ... ok
+test_matching_filament_preserves_different_spool_identities (__main__.BambuCoreTests.test_matching_filament_preserves_different_spool_identities) ... ok
+test_material_signature_is_required (__main__.BambuCoreTests.test_material_signature_is_required) ... ok
+test_minimum_capture_preserves_optional_unknowns (__main__.BambuCoreTests.test_minimum_capture_preserves_optional_unknowns) ... ok
+test_nonfinite_and_implausible_diameter_rejected (__main__.BambuCoreTests.test_nonfinite_and_implausible_diameter_rejected) ... ok
+test_nonfinite_optional_nozzle_stays_null_with_raw_bytes (__main__.BambuCoreTests.test_nonfinite_optional_nozzle_stays_null_with_raw_bytes) ... ok
+test_partial_capture_high_mask_bit (__main__.BambuCoreTests.test_partial_capture_high_mask_bit) ... ok
+test_real_fixture_bambu_abs (__main__.BambuCoreTests.test_real_fixture_bambu_abs) ... ok
+test_real_fixture_bambu_petg (__main__.BambuCoreTests.test_real_fixture_bambu_petg) ... ok
+test_real_fixture_bambu_pink (__main__.BambuCoreTests.test_real_fixture_bambu_pink) ... ok
+test_real_fixture_bambu_red (__main__.BambuCoreTests.test_real_fixture_bambu_red) ... ok
+test_real_fixture_bambu_translucent_blu (__main__.BambuCoreTests.test_real_fixture_bambu_translucent_blu) ... ok
+test_real_fixture_bambu_wood (__main__.BambuCoreTests.test_real_fixture_bambu_wood) ... ok
+test_required_blocks_must_be_marked_read (__main__.BambuCoreTests.test_required_blocks_must_be_marked_read) ... ok
+test_required_text_rejects_nonprintable_and_hidden_suffix (__main__.BambuCoreTests.test_required_text_rejects_nonprintable_and_hidden_suffix) ... ok
+test_supported_diameter_range_edges (__main__.BambuCoreTests.test_supported_diameter_range_edges) ... ok
+test_synthetic_secondary_color_uses_reverse_abgr (__main__.BambuCoreTests.test_synthetic_secondary_color_uses_reverse_abgr) ... ok
+test_tray_id_preserves_internal_zero_bytes (__main__.BambuCoreTests.test_tray_id_preserves_internal_zero_bytes) ... ok
+test_two_tag_uids_share_one_spool_identity (__main__.BambuCoreTests.test_two_tag_uids_share_one_spool_identity) ... ok
+test_unknown_color_format_preserves_raw_block (__main__.BambuCoreTests.test_unknown_color_format_preserves_raw_block) ... ok
+test_unknown_identity_byte_uses_uid_fallback (__main__.BambuCoreTests.test_unknown_identity_byte_uses_uid_fallback) ... ok
+test_unknown_material_and_full_eight_byte_ids (__main__.BambuCoreTests.test_unknown_material_and_full_eight_byte_ids) ... ok
+test_unknown_required_byte_does_not_become_zero (__main__.BambuCoreTests.test_unknown_required_byte_does_not_become_zero) ... ok
+
+----------------------------------------------------------------------
+Ran 34 tests in 0.944s
+
+OK
+
+
+Inventory
+
+Storage integration: 173 assertions passed (host filesystem adapter).
+
+
+Bluetooth receiver
+
+test_bad_final_crc_cancels_and_returns_no_snapshot (test_receiver.ClientFlowTests.test_bad_final_crc_cancels_and_returns_no_snapshot) ... ok
+test_disconnect_fails_promptly (test_receiver.ClientFlowTests.test_disconnect_fails_promptly) ... ok
+test_loss_and_retry_produce_exactly_one_copy (test_receiver.ClientFlowTests.test_loss_and_retry_produce_exactly_one_copy) ... ok
+test_unresponsive_peer_is_bounded (test_receiver.ClientFlowTests.test_unresponsive_peer_is_bounded) ... ok
+test_checksum_mismatch_invalidates_complete_inventory (test_receiver.ReceiverTests.test_checksum_mismatch_invalidates_complete_inventory) ... ok
+test_crc32_known_vector_matches_firmware_polynomial (test_receiver.ReceiverTests.test_crc32_known_vector_matches_firmware_polynomial) ... ok
+test_duplicate_spool_id_is_rejected (test_receiver.ReceiverTests.test_duplicate_spool_id_is_rejected) ... ok
+test_empty_inventory_has_verified_end (test_receiver.ReceiverTests.test_empty_inventory_has_verified_end) ... ok
+test_incomplete_transfer_cannot_be_saved_as_result (test_receiver.ReceiverTests.test_incomplete_transfer_cannot_be_saved_as_result) ... ok
+test_inventory_enumeration_failure_is_not_an_empty_export (test_receiver.ReceiverTests.test_inventory_enumeration_failure_is_not_an_empty_export) ... ok
+test_list_mode (test_receiver.ReceiverTests.test_list_mode) ... ok
+test_lost_fragment_requires_retry_before_next_sequence (test_receiver.ReceiverTests.test_lost_fragment_requires_retry_before_next_sequence) ... ok
+test_output_is_exclusive_and_replacement_is_explicit (test_receiver.ReceiverTests.test_output_is_exclusive_and_replacement_is_explicit) ... ok
+test_retry_with_changed_data_is_rejected (test_receiver.ReceiverTests.test_retry_with_changed_data_is_rejected) ... ok
+test_size_limit_is_enforced_before_json_parse (test_receiver.ReceiverTests.test_size_limit_is_enforced_before_json_parse) ... ok
+test_small_mtu_unicode_and_repeated_notifications (test_receiver.ReceiverTests.test_small_mtu_unicode_and_repeated_notifications) ... ok
+test_stale_transfer_does_not_advance_sequence (test_receiver.ReceiverTests.test_stale_transfer_does_not_advance_sequence) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.206s
+
+OK

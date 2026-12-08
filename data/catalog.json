@@ -1,0 +1,1598 @@
+{
+  "schema_version": 1,
+  "version": "2026.11.22.1",
+  "entries": [
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA00",
+      "variant_id": "A00-A0",
+      "color_name": "Orange",
+      "filament_code": "10300",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA00",
+      "variant_id": "A00-A1",
+      "color_name": "Pumpkin Orange",
+      "filament_code": "10301",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA00",
+      "variant_id": "A00-B08",
+      "color_name": "Cyan",
+      "filament_code": "10603",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA00",
+      "variant_id": "A00-B1",
+      "color_name": "Blue Grey",
+      "filament_code": "10602",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA00",
+      "variant_id": "A00-B3",
+      "color_name": "Cobalt Blue",
+      "filament_code": "10604",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA00",
+      "variant_id": "A00-B4",
+      "color_name": "Blue",
+      "filament_code": "10601",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA00",
+      "variant_id": "A00-B5",
+      "color_name": "Turquoise",
+      "filament_code": "10605",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA00",
+      "variant_id": "A00-B8",
+      "color_name": "Cyan",
+      "filament_code": "10603",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA00",
+      "variant_id": "A00-D0",
+      "color_name": "Gray",
+      "filament_code": "10103",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA00",
+      "variant_id": "A00-D1",
+      "color_name": "Silver",
+      "filament_code": "10102",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA00",
+      "variant_id": "A00-D2",
+      "color_name": "Light Gray",
+      "filament_code": "10104",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA00",
+      "variant_id": "A00-D3",
+      "color_name": "Dark Gray",
+      "filament_code": "10105",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA00",
+      "variant_id": "A00-G1",
+      "color_name": "Bambu Green",
+      "filament_code": "10501",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA00",
+      "variant_id": "A00-G2",
+      "color_name": "Mistletoe Green",
+      "filament_code": "10502",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA00",
+      "variant_id": "A00-G3",
+      "color_name": "Bright Green",
+      "filament_code": "10503",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA00",
+      "variant_id": "A00-K0",
+      "color_name": "Black",
+      "filament_code": "10101",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA00",
+      "variant_id": "A00-M0",
+      "color_name": "Arctic Whisper",
+      "filament_code": "10900",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA00",
+      "variant_id": "A00-M1",
+      "color_name": "Solar Breeze",
+      "filament_code": "10901",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA00",
+      "variant_id": "A00-M2",
+      "color_name": "Ocean to Meadow",
+      "filament_code": "10902",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA00",
+      "variant_id": "A00-M3",
+      "color_name": "Pink Citrus",
+      "filament_code": "10903",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA00",
+      "variant_id": "A00-M4",
+      "color_name": "Mint Lime",
+      "filament_code": "10904",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA00",
+      "variant_id": "A00-M5",
+      "color_name": "Blueberry Bubblegum",
+      "filament_code": "10905",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA00",
+      "variant_id": "A00-M6",
+      "color_name": "Dusk Glare",
+      "filament_code": "10906",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA00",
+      "variant_id": "A00-M7",
+      "color_name": "Cotton Candy Cloud",
+      "filament_code": "10907",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA00",
+      "variant_id": "A00-N0",
+      "color_name": "Brown",
+      "filament_code": "10800",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA00",
+      "variant_id": "A00-N1",
+      "color_name": "Cocoa Brown",
+      "filament_code": "10802",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA00",
+      "variant_id": "A00-P0",
+      "color_name": "Beige",
+      "filament_code": "10201",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA00",
+      "variant_id": "A00-P2",
+      "color_name": "Indigo Purple",
+      "filament_code": "10701",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA00",
+      "variant_id": "A00-P5",
+      "color_name": "Purple",
+      "filament_code": "10700",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA00",
+      "variant_id": "A00-P6",
+      "color_name": "Magenta",
+      "filament_code": "10202",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA00",
+      "variant_id": "A00-P7",
+      "color_name": "Pink",
+      "filament_code": "10203",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA00",
+      "variant_id": "A00-R0",
+      "color_name": "Red",
+      "filament_code": "10200",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA00",
+      "variant_id": "A00-R2",
+      "color_name": "Maroon Red",
+      "filament_code": "10205",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA00",
+      "variant_id": "A00-R3",
+      "color_name": "Hot Pink",
+      "filament_code": "10204",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA00",
+      "variant_id": "A00-W1",
+      "color_name": "Jade White",
+      "filament_code": "10100",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA00",
+      "variant_id": "A00-Y0",
+      "color_name": "Yellow",
+      "filament_code": "10400",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA00",
+      "variant_id": "A00-Y2",
+      "color_name": "Sunflower Yellow",
+      "filament_code": "10402",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA00",
+      "variant_id": "A00-Y3",
+      "color_name": "Bronze",
+      "filament_code": "10801",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA00",
+      "variant_id": "A00-Y4",
+      "color_name": "Gold",
+      "filament_code": "10401",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA01",
+      "variant_id": "A01-A2",
+      "color_name": "Mandarin Orange",
+      "filament_code": "11300",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA01",
+      "variant_id": "A01-B0",
+      "color_name": "Sky Blue",
+      "filament_code": "11603",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA01",
+      "variant_id": "A01-B3",
+      "color_name": "Marine Blue",
+      "filament_code": "11600",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA01",
+      "variant_id": "A01-B4",
+      "color_name": "Ice Blue",
+      "filament_code": "11601",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA01",
+      "variant_id": "A01-B6",
+      "color_name": "Dark Blue",
+      "filament_code": "11602",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA01",
+      "variant_id": "A01-D0",
+      "color_name": "Nardo Gray",
+      "filament_code": "11104",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA01",
+      "variant_id": "A01-D3",
+      "color_name": "Ash Gray",
+      "filament_code": "11102",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA01",
+      "variant_id": "A01-G0",
+      "color_name": "Apple Green",
+      "filament_code": "11502",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA01",
+      "variant_id": "A01-G1",
+      "color_name": "Grass Green",
+      "filament_code": "11500",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA01",
+      "variant_id": "A01-G7",
+      "color_name": "Dark Green",
+      "filament_code": "11501",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA01",
+      "variant_id": "A01-K1",
+      "color_name": "Charcoal",
+      "filament_code": "11101",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA01",
+      "variant_id": "A01-N0",
+      "color_name": "Dark Chocolate",
+      "filament_code": "11802",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA01",
+      "variant_id": "A01-N1",
+      "color_name": "Latte Brown",
+      "filament_code": "11800",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA01",
+      "variant_id": "A01-N2",
+      "color_name": "Dark Brown",
+      "filament_code": "11801",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA01",
+      "variant_id": "A01-N3",
+      "color_name": "Caramel",
+      "filament_code": "11803",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA01",
+      "variant_id": "A01-P3",
+      "color_name": "Sakura Pink",
+      "filament_code": "11201",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA01",
+      "variant_id": "A01-P4",
+      "color_name": "Lilac Purple",
+      "filament_code": "11700",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA01",
+      "variant_id": "A01-R1",
+      "color_name": "Scarlet Red",
+      "filament_code": "11200",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA01",
+      "variant_id": "A01-R2",
+      "color_name": "Terracotta",
+      "filament_code": "11203",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA01",
+      "variant_id": "A01-R3",
+      "color_name": "Plum",
+      "filament_code": "11204",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA01",
+      "variant_id": "A01-R4",
+      "color_name": "Dark Red",
+      "filament_code": "11202",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA01",
+      "variant_id": "A01-W2",
+      "color_name": "Ivory White",
+      "filament_code": "11100",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA01",
+      "variant_id": "A01-W3",
+      "color_name": "Bone White",
+      "filament_code": "11103",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA01",
+      "variant_id": "A01-Y2",
+      "color_name": "Lemon Yellow",
+      "filament_code": "11400",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA01",
+      "variant_id": "A01-Y3",
+      "color_name": "Desert Tan",
+      "filament_code": "11401",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA02",
+      "variant_id": "A02-B2",
+      "color_name": "Cobalt Blue Metallic",
+      "filament_code": "13600",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA02",
+      "variant_id": "A02-D2",
+      "color_name": "Iron Gray Metallic",
+      "filament_code": "13100",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA02",
+      "variant_id": "A02-G2",
+      "color_name": "Oxide Green Metallic",
+      "filament_code": "13500",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA02",
+      "variant_id": "A02-Y1",
+      "color_name": "Iridium Gold Metallic",
+      "filament_code": "13400",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA06",
+      "variant_id": "A06-B0",
+      "color_name": "Baby Blue",
+      "filament_code": "13603",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA06",
+      "variant_id": "A06-B1",
+      "color_name": "Blue",
+      "filament_code": "13604",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA06",
+      "variant_id": "A06-D0",
+      "color_name": "Titan Gray",
+      "filament_code": "13108",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA06",
+      "variant_id": "A06-D1",
+      "color_name": "Silver",
+      "filament_code": "13109",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA06",
+      "variant_id": "A06-G0",
+      "color_name": "Candy Green",
+      "filament_code": "13506",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA06",
+      "variant_id": "A06-G1",
+      "color_name": "Mint",
+      "filament_code": "13507",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA06",
+      "variant_id": "A06-P0",
+      "color_name": "Purple",
+      "filament_code": "13702",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA06",
+      "variant_id": "A06-R0",
+      "color_name": "Candy Red",
+      "filament_code": "13205",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA06",
+      "variant_id": "A06-R1",
+      "color_name": "Rose Gold",
+      "filament_code": "13206",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA06",
+      "variant_id": "A06-R2",
+      "color_name": "Pink",
+      "filament_code": "13207",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA06",
+      "variant_id": "A06-W0",
+      "color_name": "White",
+      "filament_code": "13110",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA06",
+      "variant_id": "A06-Y0",
+      "color_name": "Champagne",
+      "filament_code": "13404",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA06",
+      "variant_id": "A06-Y1",
+      "color_name": "Gold",
+      "filament_code": "13405",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA05",
+      "variant_id": "A05-M1",
+      "color_name": "South Beach",
+      "filament_code": "13906",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA05",
+      "variant_id": "A05-M4",
+      "color_name": "Aurora Purple",
+      "filament_code": "13909",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA05",
+      "variant_id": "A05-M8",
+      "color_name": "Dawn Radiance",
+      "filament_code": "13912",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA05",
+      "variant_id": "A05-T1",
+      "color_name": "Gilded Rose",
+      "filament_code": "13901",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA05",
+      "variant_id": "A05-T2",
+      "color_name": "Midnight Blaze",
+      "filament_code": "13902",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA05",
+      "variant_id": "A05-T3",
+      "color_name": "Neon City",
+      "filament_code": "13903",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA05",
+      "variant_id": "A05-T4",
+      "color_name": "Blue Hawaii",
+      "filament_code": "13904",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA05",
+      "variant_id": "A05-T5",
+      "color_name": "Velvet Eclipse",
+      "filament_code": "13905",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA07",
+      "variant_id": "A07-D4",
+      "color_name": "White Marble",
+      "filament_code": "13103",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA07",
+      "variant_id": "A07-R5",
+      "color_name": "Red Granite",
+      "filament_code": "13201",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA08",
+      "variant_id": "A08-B7",
+      "color_name": "Royal Purple Sparkle",
+      "filament_code": "13700",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA08",
+      "variant_id": "A08-D5",
+      "color_name": "Slate Gray Sparkle",
+      "filament_code": "13102",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA08",
+      "variant_id": "A08-G3",
+      "color_name": "Alpine Green Sparkle",
+      "filament_code": "13501",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA08",
+      "variant_id": "A08-K2",
+      "color_name": "Onyx Black Sparkle",
+      "filament_code": "13101",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA08",
+      "variant_id": "A08-R2",
+      "color_name": "Crimson Red Sparkle",
+      "filament_code": "13200",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA08",
+      "variant_id": "A08-Y1",
+      "color_name": "Classic Gold Sparkle",
+      "filament_code": "13402",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA09",
+      "variant_id": "A09-A0",
+      "color_name": "Orange",
+      "filament_code": "12002",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA09",
+      "variant_id": "A09-B4",
+      "color_name": "Light Blue",
+      "filament_code": "12004",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA09",
+      "variant_id": "A09-B5",
+      "color_name": "Lavender Blue",
+      "filament_code": "12005",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA09",
+      "variant_id": "A09-D1",
+      "color_name": "Silver",
+      "filament_code": "12001",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA09",
+      "variant_id": "A09-R3",
+      "color_name": "Vermilion Red",
+      "filament_code": "12003",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA09",
+      "variant_id": "A09-Y0",
+      "color_name": "Yellow",
+      "filament_code": "12000",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA10",
+      "variant_id": "A10-D0",
+      "color_name": "Gray",
+      "filament_code": "12105",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA10",
+      "variant_id": "A10-W0",
+      "color_name": "White",
+      "filament_code": "12107",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA11",
+      "variant_id": "A11-K0",
+      "color_name": "Black",
+      "filament_code": "14103",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA11",
+      "variant_id": "A11-W0",
+      "color_name": "White",
+      "filament_code": "14102",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA12",
+      "variant_id": "A12-A0",
+      "color_name": "Orange",
+      "filament_code": "15300",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA12",
+      "variant_id": "A12-B0",
+      "color_name": "Blue",
+      "filament_code": "15600",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA12",
+      "variant_id": "A12-G0",
+      "color_name": "Green",
+      "filament_code": "15500",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA12",
+      "variant_id": "A12-R0",
+      "color_name": "Pink",
+      "filament_code": "15200",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA12",
+      "variant_id": "A12-Y0",
+      "color_name": "Yellow",
+      "filament_code": "15400",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA15",
+      "variant_id": "A15-B0",
+      "color_name": "Purple",
+      "filament_code": "13602",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA15",
+      "variant_id": "A15-G0",
+      "color_name": "Green",
+      "filament_code": "13503",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA15",
+      "variant_id": "A15-G1",
+      "color_name": "Nebulae",
+      "filament_code": "13504",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA15",
+      "variant_id": "A15-R0",
+      "color_name": "Brown",
+      "filament_code": "13203",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA16",
+      "variant_id": "A16-G0",
+      "color_name": "Classic Birch",
+      "filament_code": "13505",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA16",
+      "variant_id": "A16-K0",
+      "color_name": "Black Walnut",
+      "filament_code": "13107",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA16",
+      "variant_id": "A16-N0",
+      "color_name": "Clay Brown",
+      "filament_code": "13801",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA16",
+      "variant_id": "A16-R0",
+      "color_name": "Rosewood",
+      "filament_code": "13204",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA16",
+      "variant_id": "A16-W0",
+      "color_name": "White Oak",
+      "filament_code": "13106",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA16",
+      "variant_id": "A16-Y0",
+      "color_name": "Ochre Yellow",
+      "filament_code": "13403",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA17",
+      "variant_id": "A17-A0",
+      "color_name": "Orange",
+      "filament_code": "13301",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA17",
+      "variant_id": "A17-B1",
+      "color_name": "Blue",
+      "filament_code": "13611",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA17",
+      "variant_id": "A17-P0",
+      "color_name": "Purple",
+      "filament_code": "13710",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA18",
+      "variant_id": "A18-B0",
+      "color_name": "Cyan",
+      "filament_code": "16600",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA18",
+      "variant_id": "A18-B1",
+      "color_name": "Blue",
+      "filament_code": "16601",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA18",
+      "variant_id": "A18-D0",
+      "color_name": "Gray",
+      "filament_code": "16101",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA18",
+      "variant_id": "A18-K0",
+      "color_name": "Black",
+      "filament_code": "16100",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA18",
+      "variant_id": "A18-P0",
+      "color_name": "Matte Beige",
+      "filament_code": "16602",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA18",
+      "variant_id": "A18-R0",
+      "color_name": "Red",
+      "filament_code": "16200",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA18",
+      "variant_id": "A18-W0",
+      "color_name": "White",
+      "filament_code": "16103",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA18",
+      "variant_id": "A18-Y0",
+      "color_name": "Yellow",
+      "filament_code": "16400",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA50",
+      "variant_id": "A50-D6",
+      "color_name": "Lava Gray",
+      "filament_code": "14101",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFA50",
+      "variant_id": "A50-K0",
+      "color_name": "Black",
+      "filament_code": "14100",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFB00",
+      "variant_id": "B00-A0",
+      "color_name": "Orange",
+      "filament_code": "40300",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFB00",
+      "variant_id": "B00-B0",
+      "color_name": "Blue",
+      "filament_code": "40600",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFB00",
+      "variant_id": "B00-B4",
+      "color_name": "Azure",
+      "filament_code": "40601",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFB00",
+      "variant_id": "B00-B6",
+      "color_name": "Navy Blue",
+      "filament_code": "40602",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFB00",
+      "variant_id": "B00-D0",
+      "color_name": "Gray",
+      "filament_code": "20101",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFB00",
+      "variant_id": "B00-D1",
+      "color_name": "Silver",
+      "filament_code": "40102",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFB00",
+      "variant_id": "B00-G6",
+      "color_name": "Bambu Green",
+      "filament_code": "40500",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFB00",
+      "variant_id": "B00-G7",
+      "color_name": "Olive",
+      "filament_code": "40502",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFB00",
+      "variant_id": "B00-K0",
+      "color_name": "Black",
+      "filament_code": "40101",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFB00",
+      "variant_id": "B00-R0",
+      "color_name": "Red",
+      "filament_code": "40200",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFB00",
+      "variant_id": "B00-W0",
+      "color_name": "White",
+      "filament_code": "40100",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFB00",
+      "variant_id": "B00-Y1",
+      "color_name": "Tangerine Yellow",
+      "filament_code": "40402",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFB01",
+      "variant_id": "B01-D0",
+      "color_name": "Gray",
+      "filament_code": "45102",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFB01",
+      "variant_id": "B01-K0",
+      "color_name": "Black",
+      "filament_code": "45101",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFB01",
+      "variant_id": "B01-W0",
+      "color_name": "White",
+      "filament_code": "45100",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFB02",
+      "variant_id": "B02-W0",
+      "color_name": "White",
+      "filament_code": "46100",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFB50",
+      "variant_id": "B50-A0",
+      "color_name": "Orange",
+      "filament_code": "41300",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFB50",
+      "variant_id": "B50-K0",
+      "color_name": "Black",
+      "filament_code": "41101",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFC00",
+      "variant_id": "C00-C0",
+      "color_name": "Clear Black",
+      "filament_code": "60102",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFC00",
+      "variant_id": "C00-C1",
+      "color_name": "Transparent",
+      "filament_code": "60103",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFC00",
+      "variant_id": "C00-K0",
+      "color_name": "Black",
+      "filament_code": "60101",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFC00",
+      "variant_id": "C00-W0",
+      "color_name": "White",
+      "filament_code": "60100",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFC01",
+      "variant_id": "C01-K0",
+      "color_name": "Black",
+      "filament_code": "63100",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFG01",
+      "variant_id": "G01-A0",
+      "color_name": "Translucent Orange",
+      "filament_code": "32300",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFG01",
+      "variant_id": "G01-B0",
+      "color_name": "Translucent Light Blue",
+      "filament_code": "32600",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFG01",
+      "variant_id": "G01-C0",
+      "color_name": "Clear",
+      "filament_code": "32101",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFG01",
+      "variant_id": "G01-D0",
+      "color_name": "Translucent Gray",
+      "filament_code": "32100",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFG01",
+      "variant_id": "G01-G0",
+      "color_name": "Translucent Olive",
+      "filament_code": "32500",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFG01",
+      "variant_id": "G01-G1",
+      "color_name": "Translucent Teal",
+      "filament_code": "32501",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFG01",
+      "variant_id": "G01-N0",
+      "color_name": "Translucent Brown",
+      "filament_code": "32800",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFG01",
+      "variant_id": "G01-P0",
+      "color_name": "Translucent Purple",
+      "filament_code": "32700",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFG01",
+      "variant_id": "G01-P1",
+      "color_name": "Translucent Pink",
+      "filament_code": "32200",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFG02",
+      "variant_id": "G02-A0",
+      "color_name": "Orange",
+      "filament_code": "33300",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFG02",
+      "variant_id": "G02-B0",
+      "color_name": "Blue",
+      "filament_code": "33600",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFG02",
+      "variant_id": "G02-B1",
+      "color_name": "Lake Blue",
+      "filament_code": "33601",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFG02",
+      "variant_id": "G02-D0",
+      "color_name": "Gray",
+      "filament_code": "33101",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFG02",
+      "variant_id": "G02-D1",
+      "color_name": "Dark Gray",
+      "filament_code": "33103",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFG02",
+      "variant_id": "G02-G0",
+      "color_name": "Green",
+      "filament_code": "33500",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFG02",
+      "variant_id": "G02-G1",
+      "color_name": "Lime Green",
+      "filament_code": "33501",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFG02",
+      "variant_id": "G02-G2",
+      "color_name": "Forest Green",
+      "filament_code": "33502",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFG02",
+      "variant_id": "G02-K0",
+      "color_name": "Black",
+      "filament_code": "33102",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFG02",
+      "variant_id": "G02-N1",
+      "color_name": "Peanut Brown",
+      "filament_code": "33801",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFG02",
+      "variant_id": "G02-R0",
+      "color_name": "Red",
+      "filament_code": "33200",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFG02",
+      "variant_id": "G02-W0",
+      "color_name": "White",
+      "filament_code": "33100",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFG02",
+      "variant_id": "G02-Y0",
+      "color_name": "Yellow",
+      "filament_code": "33400",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFG02",
+      "variant_id": "G02-Y1",
+      "color_name": "Cream",
+      "filament_code": "33401",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFG50",
+      "variant_id": "G50-K0",
+      "color_name": "Black",
+      "filament_code": "31100",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFG50",
+      "variant_id": "G50-P7",
+      "color_name": "Violet Purple",
+      "filament_code": "31700",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFN04",
+      "variant_id": "N04-K0",
+      "color_name": "Black",
+      "filament_code": "70100",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFN08",
+      "variant_id": "N08-K0",
+      "color_name": "Black",
+      "filament_code": "72104",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFS02",
+      "variant_id": "S02-W0",
+      "color_name": "Nature",
+      "filament_code": "65102",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFS02",
+      "variant_id": "S02-W1",
+      "color_name": "White",
+      "filament_code": "65104",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFS03",
+      "variant_id": "S03-G1",
+      "color_name": "Green",
+      "filament_code": "65500",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFS04",
+      "variant_id": "S04-Y0",
+      "color_name": "Clear",
+      "filament_code": "66400",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFS05",
+      "variant_id": "S05-C0",
+      "color_name": "Black",
+      "filament_code": "65103",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFS06",
+      "variant_id": "S06-W0",
+      "color_name": "White",
+      "filament_code": "66100",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFU02",
+      "variant_id": "U02-B0",
+      "color_name": "Blue",
+      "filament_code": "53600",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFU02",
+      "variant_id": "U02-D0",
+      "color_name": "Gray",
+      "filament_code": "53102",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material_id": "GFU02",
+      "variant_id": "U02-K0",
+      "color_name": "Black",
+      "filament_code": "53101",
+      "source": "https://github.com/amilham/flipper-bambu"
+    },
+    {
+      "brand": "ELEGOO",
+      "material_id": "00",
+      "variant_id": "0000",
+      "color_rgba": "#747C7EFF",
+      "color_name": "Grey",
+      "source": "https://github.com/suchmememanyskill/OpenRFID/tree/a13bc9e181374e182f61db4e69abf9fa1786cc29/test/tags/Elegoo"
+    },
+    {
+      "brand": "ELEGOO",
+      "material_id": "00",
+      "variant_id": "0000",
+      "color_rgba": "#FF0000FF",
+      "color_name": "Red",
+      "source": "https://github.com/suchmememanyskill/OpenRFID/tree/a13bc9e181374e182f61db4e69abf9fa1786cc29/test/tags/Elegoo"
+    },
+    {
+      "brand": "ELEGOO",
+      "material_id": "00",
+      "variant_id": "0000",
+      "color_rgba": "#106DD7FF",
+      "color_name": "Dark Blue",
+      "source": "https://github.com/suchmememanyskill/OpenRFID/tree/a13bc9e181374e182f61db4e69abf9fa1786cc29/test/tags/Elegoo"
+    },
+    {
+      "brand": "SUNLU",
+      "material_id": "954B",
+      "variant_id": "E945086E",
+      "color_rgba": "#3E2B2EFF",
+      "color_name": "Roasted Chestnut",
+      "source": "https://github.com/suchmememanyskill/OpenRFID/tree/a13bc9e181374e182f61db4e69abf9fa1786cc29/test/tags/Tigertag"
+    },
+    {
+      "brand": "ELEGOO",
+      "material_id": "954B",
+      "variant_id": "FFFFFFFF",
+      "color_rgba": "#BCBCBCFF",
+      "color_name": "Grey",
+      "source": "https://github.com/suchmememanyskill/OpenRFID/tree/a13bc9e181374e182f61db4e69abf9fa1786cc29/test/tags/Tigertag"
+    }
+  ]
+}

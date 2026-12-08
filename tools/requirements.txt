@@ -1,0 +1,5 @@
+# Bluetooth LE backends for macOS, Windows, and Linux; Python 3.10 or later.
+bleak==3.1.0
+# Current wheels for Apple Silicon/other platforms; final universal2 line for Intel Macs.
+cryptography==50.0.2; platform_system != "Darwin" or platform_machine == "arm64"
+cryptography==48.0.1; platform_system == "Darwin" and platform_machine != "arm64"

@@ -1,0 +1,25 @@
+PASS boot starts a fresh idle period at an arbitrary uptime
+PASS battery deadlines apply at thirty and one hundred eighty seconds
+PASS USB power permits dimming and keeps the scanner awake
+PASS ordinary activity restarts both idle deadlines
+PASS held hardware buttons remain activity every tick
+PASS held touch stays awake and release starts a fresh idle period
+PASS plugging in USB restores brightness and restarts dim timing
+PASS unplugging after prolonged USB idle grants a full battery grace period
+PASS busy work at the sleep boundary keeps full brightness
+PASS busy completion grants a full grace period even after a long blocking operation
+PASS closing an idle update window grants a fresh automatic-sleep interval
+PASS manual sleep can close an idle update window
+PASS actual busy work declines manual sleep and leaves no queued request
+PASS manual power-button sleep works while dimmed
+PASS USB power still permits an explicit manual sleep request
+PASS a touch while fully bright remains available to the UI
+PASS dim-wake contact is consumed through a long hold and release
+PASS a dim-wake touch cannot accidentally request manual sleep
+PASS non-touch activity restoring brightness leaves the next touch usable
+PASS light-sleep wake restores brightness and starts fresh timers
+PASS button wake with no touch ends suppression on the first idle tick
+PASS wake may restart the hardware millisecond counter
+PASS millis rollover preserves both deadlines
+PASS activity across millis rollover restarts the complete grace period
+Power policy: 24 scenarios, 127 checks passed

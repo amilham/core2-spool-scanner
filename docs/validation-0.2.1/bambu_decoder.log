@@ -1,0 +1,40 @@
+test_api_invalid_arguments_and_stale_output (__main__.BambuCoreTests.test_api_invalid_arguments_and_stale_output) ... ok
+test_binary_optional_text_preserves_raw_block (__main__.BambuCoreTests.test_binary_optional_text_preserves_raw_block) ... ok
+test_blank_tray_ids_use_uid_identity (__main__.BambuCoreTests.test_blank_tray_ids_use_uid_identity) ... ok
+test_cyan_observed_variant_alias_preserves_tag_fields (__main__.BambuCoreTests.test_cyan_observed_variant_alias_preserves_tag_fields) ... ok
+test_hkdf_known_answer_all_sixteen_sectors (__main__.BambuCoreTests.test_hkdf_known_answer_all_sixteen_sectors) ... ok
+test_hkdf_matches_independent_python_reference (__main__.BambuCoreTests.test_hkdf_matches_independent_python_reference) ... ok
+test_hkdf_uid_order_and_info_terminator (__main__.BambuCoreTests.test_hkdf_uid_order_and_info_terminator) ... ok
+test_invalid_dates_keep_raw_text (__main__.BambuCoreTests.test_invalid_dates_keep_raw_text) ... ok
+test_invalid_uid_lengths_rejected (__main__.BambuCoreTests.test_invalid_uid_lengths_rejected) ... ok
+test_json_quotes_and_backslashes_round_trip (__main__.BambuCoreTests.test_json_quotes_and_backslashes_round_trip) ... ok
+test_leap_day_formats_without_inventing_timezone (__main__.BambuCoreTests.test_leap_day_formats_without_inventing_timezone) ... ok
+test_long_uid_fallback_preserves_all_bytes (__main__.BambuCoreTests.test_long_uid_fallback_preserves_all_bytes) ... ok
+test_mask_highest_bit_formats_without_truncation (__main__.BambuCoreTests.test_mask_highest_bit_formats_without_truncation) ... ok
+test_matching_filament_preserves_different_spool_identities (__main__.BambuCoreTests.test_matching_filament_preserves_different_spool_identities) ... ok
+test_material_signature_is_required (__main__.BambuCoreTests.test_material_signature_is_required) ... ok
+test_minimum_capture_preserves_optional_unknowns (__main__.BambuCoreTests.test_minimum_capture_preserves_optional_unknowns) ... ok
+test_nonfinite_and_implausible_diameter_rejected (__main__.BambuCoreTests.test_nonfinite_and_implausible_diameter_rejected) ... ok
+test_nonfinite_optional_nozzle_stays_null_with_raw_bytes (__main__.BambuCoreTests.test_nonfinite_optional_nozzle_stays_null_with_raw_bytes) ... ok
+test_partial_capture_high_mask_bit (__main__.BambuCoreTests.test_partial_capture_high_mask_bit) ... ok
+test_real_fixture_bambu_abs (__main__.BambuCoreTests.test_real_fixture_bambu_abs) ... ok
+test_real_fixture_bambu_petg (__main__.BambuCoreTests.test_real_fixture_bambu_petg) ... ok
+test_real_fixture_bambu_pink (__main__.BambuCoreTests.test_real_fixture_bambu_pink) ... ok
+test_real_fixture_bambu_red (__main__.BambuCoreTests.test_real_fixture_bambu_red) ... ok
+test_real_fixture_bambu_translucent_blu (__main__.BambuCoreTests.test_real_fixture_bambu_translucent_blu) ... ok
+test_real_fixture_bambu_wood (__main__.BambuCoreTests.test_real_fixture_bambu_wood) ... ok
+test_required_blocks_must_be_marked_read (__main__.BambuCoreTests.test_required_blocks_must_be_marked_read) ... ok
+test_required_text_rejects_nonprintable_and_hidden_suffix (__main__.BambuCoreTests.test_required_text_rejects_nonprintable_and_hidden_suffix) ... ok
+test_supported_diameter_range_edges (__main__.BambuCoreTests.test_supported_diameter_range_edges) ... ok
+test_synthetic_secondary_color_uses_reverse_abgr (__main__.BambuCoreTests.test_synthetic_secondary_color_uses_reverse_abgr) ... ok
+test_tray_id_preserves_internal_zero_bytes (__main__.BambuCoreTests.test_tray_id_preserves_internal_zero_bytes) ... ok
+test_two_tag_uids_share_one_spool_identity (__main__.BambuCoreTests.test_two_tag_uids_share_one_spool_identity) ... ok
+test_unknown_color_format_preserves_raw_block (__main__.BambuCoreTests.test_unknown_color_format_preserves_raw_block) ... ok
+test_unknown_identity_byte_uses_uid_fallback (__main__.BambuCoreTests.test_unknown_identity_byte_uses_uid_fallback) ... ok
+test_unknown_material_and_full_eight_byte_ids (__main__.BambuCoreTests.test_unknown_material_and_full_eight_byte_ids) ... ok
+test_unknown_required_byte_does_not_become_zero (__main__.BambuCoreTests.test_unknown_required_byte_does_not_become_zero) ... ok
+
+----------------------------------------------------------------------
+Ran 35 tests in 1.390s
+
+OK

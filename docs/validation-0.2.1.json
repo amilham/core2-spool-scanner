@@ -1,0 +1,223 @@
+{
+  "firmware_version": "0.2.1",
+  "hardware_validation": "pending physical sleep/wake, reader recovery, BLE reconnection and current measurement",
+  "tests": [
+    {
+      "name": "bambu_decoder",
+      "command": [
+        "python3",
+        "tests/run_tests.py"
+      ],
+      "exit_code": 0,
+      "seconds": 1.48,
+      "summary": [
+        "test_unknown_required_byte_does_not_become_zero (__main__.BambuCoreTests.test_unknown_required_byte_does_not_become_zero) ... ok",
+        "",
+        "----------------------------------------------------------------------",
+        "Ran 35 tests in 1.390s",
+        "",
+        "OK"
+      ]
+    },
+    {
+      "name": "inventory",
+      "command": [
+        "python3",
+        "tests/run_storage_tests.py"
+      ],
+      "exit_code": 0,
+      "seconds": 4.32,
+      "summary": [
+        "Storage integration: 173 assertions passed (host filesystem adapter)."
+      ]
+    },
+    {
+      "name": "catalog_registration",
+      "command": [
+        "python3",
+        "tests/run_catalog_tests.py"
+      ],
+      "exit_code": 0,
+      "seconds": 6.75,
+      "summary": [
+        "70 catalog/registration/storage checks passed."
+      ]
+    },
+    {
+      "name": "type2_decoder",
+      "command": [
+        "python3",
+        "tests/run_type2_tests.py"
+      ],
+      "exit_code": 0,
+      "seconds": 3.03,
+      "summary": [
+        "PASS truncated NDEF payload remains a raw registration candidate",
+        "PASS missing NDEF page cannot create a partially decoded record",
+        "PASS chunked NDEF records stay diagnostic",
+        "PASS opaque existing Type2 data prompts registration and stays protected from writes",
+        "PASS deterministic malformed radio payloads remain bounded, valid JSON",
+        "Type 2 portable tests: 42/42 named cases passed"
+      ]
+    },
+    {
+      "name": "type2_reader",
+      "command": [
+        "python3",
+        "tests/run_type2_reader_tests.py"
+      ],
+      "exit_code": 0,
+      "seconds": 3.4,
+      "summary": [
+        "TagReader host integration: 330 assertions passed"
+      ]
+    },
+    {
+      "name": "update_engine",
+      "command": [
+        "python3",
+        "tests/run_update_tests.py"
+      ],
+      "exit_code": 0,
+      "seconds": 3.43,
+      "summary": [
+        "main: 995 update checks passed",
+        "trial-before-begin: 4 update checks passed",
+        "trial-confirm: 7 update checks passed",
+        "trial-rollback-failure: 7 update checks passed",
+        "corrupt-owner: 3 update checks passed",
+        "owner-commit-failure: 32 update checks passed"
+      ]
+    },
+    {
+      "name": "power_policy",
+      "command": [
+        "python3",
+        "tests/run_power_tests.py"
+      ],
+      "exit_code": 0,
+      "seconds": 0.65,
+      "summary": [
+        "PASS light-sleep wake restores brightness and starts fresh timers",
+        "PASS button wake with no touch ends suppression on the first idle tick",
+        "PASS wake may restart the hardware millisecond counter",
+        "PASS millis rollover preserves both deadlines",
+        "PASS activity across millis rollover restarts the complete grace period",
+        "Power policy: 24 scenarios, 127 checks passed"
+      ]
+    },
+    {
+      "name": "sleep_hardware",
+      "command": [
+        "python3",
+        "tests/run_sleep_tests.py"
+      ],
+      "exit_code": 0,
+      "summary": [
+        "76 sleep checks passed"
+      ],
+      "final_revision_check": "rerun after USB insertion and PMIC read-failure guards"
+    },
+    {
+      "name": "companion_receiver",
+      "command": [
+        "python3",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_*.py"
+      ],
+      "exit_code": 0,
+      "seconds": 0.68,
+      "summary": [
+        "..............................................",
+        "----------------------------------------------------------------------",
+        "Ran 46 tests in 0.553s",
+        "",
+        "OK"
+      ]
+    },
+    {
+      "name": "mac_installer",
+      "command": [
+        "python3",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_setup.py"
+      ],
+      "exit_code": 0,
+      "seconds": 0.14,
+      "summary": [
+        ".....................",
+        "----------------------------------------------------------------------",
+        "Ran 21 tests in 0.019s",
+        "",
+        "OK"
+      ]
+    }
+  ],
+  "build": {
+    "result": "passed",
+    "environment": "core2",
+    "platform": "espressif32@6.12.0",
+    "application_bytes": 1323824,
+    "application_slot_bytes": 3145728,
+    "partitions_unchanged": true,
+    "bootloader_unchanged": true,
+    "images": [
+      {
+        "file": "firmware/bootloader.bin",
+        "offset": "0x1000",
+        "size": 17536,
+        "sha256": "a23f2db3a09e9df581a397ade210cce2224b593f8ae563a28f75b5b9795f30b3"
+      },
+      {
+        "file": "firmware/partitions.bin",
+        "offset": "0x8000",
+        "size": 3072,
+        "sha256": "9449a7020364b6a821261c8962f7683850809e13a8cd6c31dde7fe53308126b5"
+      },
+      {
+        "file": "firmware/boot_app0.bin",
+        "offset": "0xe000",
+        "size": 8192,
+        "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+      },
+      {
+        "file": "firmware/firmware.bin",
+        "offset": "0x10000",
+        "size": 1323824,
+        "sha256": "9e2426c66447a0ec2b8ab541db96263b61e1cc366896813ecf423c7b4109d365"
+      }
+    ]
+  },
+  "assertions": {
+    "bambu_decoder_tests": 35,
+    "type2_decoder_cases": 42,
+    "inventory_assertions": 173,
+    "catalog_registration_checks": 70,
+    "reader_assertions": 330,
+    "update_checks": 1048,
+    "power_policy_scenarios": 24,
+    "power_policy_checks": 127,
+    "sleep_hardware_checks": 76,
+    "companion_tests": 28,
+    "receiver_tests": 18,
+    "installer_tests": 21
+  },
+  "sanitizers": {
+    "undefined_behavior": [
+      "power_policy",
+      "sleep_hardware",
+      "type2_reader"
+    ],
+    "result": "passed"
+  }
+}

@@ -1,0 +1,43 @@
+PASS five original binary fixtures retain pinned SHA-256 hashes
+PASS actual ELEGOO factory sample: elegoo_grey_pla
+PASS actual ELEGOO factory sample: elegoo_red_pla
+PASS actual ELEGOO factory sample: elegoo_dark_blue_pla
+PASS actual SUNLU TigerTag+ retains raw color/product, timestamp and unverified signature
+PASS actual basic TigerTag on NTAG215, without assigned product or signature
+PASS same product contents on different UIDs remain separate inventory items
+PASS ELEGOO missing required page retains diagnostics and prompts registration
+PASS missing optional ELEGOO production page preserves readable material
+PASS malformed packed-decimal ELEGOO material prompts review
+PASS implausible ELEGOO diameter is retained only as raw data
+PASS future ELEGOO subtype retains actual material and raw subtype
+PASS TigerTag missing required page prompts review without fabricated fields
+PASS partial signature stays unread while core TigerTag metadata survives
+PASS unknown TigerTag material/brand/diameter/unit retain IDs and null unknown values
+PASS resin type avoids interpreting curing fields as filament temperatures
+PASS zero TigerTag timestamp remains unknown
+PASS largest timestamp uses a 64-bit-safe date conversion beyond 2038
+PASS TigerTag reported remaining quantity stays separate from current measured mass
+PASS malformed UTF-8 TigerTag message yields valid JSON and raw retention
+PASS blank NTAG215/216 prompts registration and is eligible for explicit writing
+PASS blank NTAG213 registers by UID and stays outside writer scope
+PASS empty NDEF TLV is accepted as blank
+PASS hidden data beyond empty NDEF prevents overwriting
+PASS CC read-only state and static locks prevent writing
+PASS partial blank captures prevent writing
+PASS valid CC fallback reads bounded memory while writer requires known NTAG
+PASS unknown capacity yields system/UID diagnostic without guessed user pages
+PASS oversized CC caps memory and marks capture incomplete
+PASS invalid UID and out-of-bounds requested capture are rejected
+PASS all read plans finish at user-memory boundary and cover every user page
+PASS basic OpenSpool NDEF encoder/decoder roundtrip matches published fields
+PASS owner extensions retain identity separation and JSON escaping
+PASS long NDEF payload and extended TLV length decode safely
+PASS registration nominal_weight_g extension roundtrips with a coherent weight alias
+PASS encoder rejects oversized record before any tag write
+PASS encoder rejects malformed JSON, bad envelope/color and trailing objects
+PASS truncated NDEF payload remains a raw registration candidate
+PASS missing NDEF page cannot create a partially decoded record
+PASS chunked NDEF records stay diagnostic
+PASS opaque existing Type2 data prompts registration and stays protected from writes
+PASS deterministic malformed radio payloads remain bounded, valid JSON
+Type 2 portable tests: 42/42 named cases passed

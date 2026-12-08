@@ -1,0 +1,6 @@
+main: 995 update checks passed
+trial-before-begin: 4 update checks passed
+trial-confirm: 7 update checks passed
+trial-rollback-failure: 7 update checks passed
+corrupt-owner: 3 update checks passed
+owner-commit-failure: 32 update checks passed
