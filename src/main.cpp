@@ -75,6 +75,10 @@ unsigned last_pages_read = 0;
 bool last_type2 = false;
 std::string last_capture_json;
 uint32_t last_capture_ms = 0;
+// The spool saved by the last read of any tag type. Factory (MIFARE) reads leave no Type 2
+// capture, so BLE inspect falls back to this record; see inspectLastScan().
+std::string last_saved_id;
+uint32_t last_saved_ms = 0;
 std::string update_status;
 uint32_t healthy_since_ms = 0;
 uint32_t power_notice_until_ms = 0;
@@ -436,6 +440,30 @@ bool inspectCandidate(std::string& json, std::string& error) {
     return true;
 }
 
+// BLE inspect: the fresh sticker capture when there is one, otherwise the spool saved by the
+// last read of any tag type within the same 60 seconds. Registration keeps using
+// inspectCandidate(), so a factory-tag record is reported with can_register = false.
+bool inspectLastScan(std::string& json, std::string& error) {
+    if (inspectCandidate(json, error)) return true;
+    if (last_saved_id.empty() || millis() - last_saved_ms >= 60000) {
+        error = "Scan a spool, then run this action within 60 seconds."; return false;
+    }
+    std::string record;
+    if (!inventory.readRecord(last_saved_id, record, error) || !catalog.enrich(record, error)) {
+        if (error.empty()) error = "Lift and rescan the tag.";
+        return false;
+    }
+    JsonDocument document;
+    if (deserializeJson(document, record) || !document.is<JsonObject>()) {
+        error = "Lift and rescan the tag."; return false;
+    }
+    document["candidate_age_ms"] = millis() - last_saved_ms;
+    document["can_register"] = false;
+    json.clear(); error.clear();
+    serializeJson(document, json);
+    return true;
+}
+
 void refreshLatest() {
     if (!latest.id.empty()) {
         std::string json, error;
@@ -495,7 +523,7 @@ void startBleIfReady() {
               },
               [](const std::string& id, std::string& json, std::string& error) {
                   return inventory.readRecord(id, json, error) && catalog.enrich(json, error);
-              }, &updates, inspectCandidate);
+              }, &updates, inspectLastScan);
     ble_started = true;
     ble_status = ble.status();
 }
@@ -526,6 +554,7 @@ void resetInventory() {
         last_pages_read = 0;
         last_type2 = false;
         last_capture_json.clear();
+        last_saved_id.clear();
         list_page = 0;
         list_ids.clear();
         list_rows.clear();
@@ -705,6 +734,7 @@ void processScan(const ScanResult& scan) {
     last_pages_read = scan.pages_read;
     last_type2 = !scan.json.empty();
     last_capture_json.clear();
+    last_saved_id.clear();
     if (!scan.error.empty()) {
         banner = "Scan needs attention";
         banner_error = true;
@@ -778,6 +808,8 @@ void processScan(const ScanResult& scan) {
         }
     }
     latest = viewOf(json);
+    last_saved_id = latest.id;
+    last_saved_ms = millis();
     banner = added ? "Spool saved" : "Spool updated";
     if (!latest.complete) banner += " (partial)";
     banner_error = false;

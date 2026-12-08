@@ -67,6 +67,10 @@ python3 tools/spool_scanner.py inspect
 python3 tools/spool_scanner.py inspect --output last-tag.json
 ```
 
+Inspection returns the last tag read within 60 seconds. A Type 2 read returns
+its full capture. Since 0.2.2, any other read that was saved, such as a Bambu Lab
+factory tag, returns the saved spool record with `can_register: false`.
+
 An unknown tag stays available as a registration candidate. Registration
 associates user-supplied metadata with that Type 2 tag's UID and saves the spool in
 the device inventory. You can register metadata for any filament brand using

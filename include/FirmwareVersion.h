@@ -2,5 +2,5 @@
 #pragma once
 
 namespace scanner {
-inline constexpr char kFirmwareVersion[] = "0.2.1";
+inline constexpr char kFirmwareVersion[] = "0.2.2";
 }
